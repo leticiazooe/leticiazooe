@@ -1,22 +1,22 @@
 {
   "username": "leticiazooe",
-  "generated_at": "2026-12-24T14:00:19Z",
+  "generated_at": "2026-12-25T13:58:14Z",
   "range": {
     "start": "2025-12-21",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
-  "total_contributions": 7436,
-  "active_days": 152,
-  "avg_per_active_day": 48.9,
+  "total_contributions": 7452,
+  "active_days": 153,
+  "avg_per_active_day": 48.7,
   "current_streak": {
-    "length": 115,
+    "length": 117,
     "start": "2026-08-31",
-    "end": "2026-12-23"
+    "end": "2026-12-25"
   },
   "longest_streak": {
-    "length": 115,
+    "length": 117,
     "start": "2026-08-31",
-    "end": "2026-12-23"
+    "end": "2026-12-25"
   },
   "best_day": {
     "date": "2026-08-05",
@@ -53,7 +53,7 @@
     },
     {
       "month": "2026-07",
-      "total": 13
+      "total": 12
     },
     {
       "month": "2026-08",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 528
+      "total": 545
     }
   ],
   "days": [
@@ -1139,8 +1139,8 @@
     },
     {
       "date": "2026-07-21",
-      "count": 1,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-07-22",
@@ -1919,8 +1919,13 @@
     },
     {
       "date": "2026-12-24",
-      "count": 0,
-      "level": 0
+      "count": 16,
+      "level": 1
+    },
+    {
+      "date": "2026-12-25",
+      "count": 1,
+      "level": 1
     }
   ]
 }
